@@ -49,7 +49,7 @@
             animation: fadeIn 0.6s ease-out forwards;
         }
 
-        /* Header */
+       
         .header {
             background: linear-gradient(135deg, #2874f0 0%, #1c5fdb 100%);
             padding: 12px 0;
@@ -785,7 +785,7 @@
             box-shadow: 0 2px 8px rgba(56,142,60,0.3);
         }
 
-        /* Scroll to Top Button */
+        
         .scroll-top {
             position: fixed;
             bottom: 30px;
@@ -819,7 +819,7 @@
             transform: translateY(-2px);
         }
 
-        /* Footer */
+        
         .footer {
             background: linear-gradient(135deg, #1a2332 0%, #0d1117 100%);
             color: #fff;
@@ -896,7 +896,7 @@
             filter: grayscale(0%);
         }
 
-        /* Responsive Design */
+        
         @media (max-width: 1024px) {
             .header-content {
                 gap: 12px;
@@ -1078,7 +1078,7 @@
             }
         }
 
-        /* Touch and Gesture Support */
+       
         @media (hover: none) and (pointer: coarse) {
             .product-card:hover {
                 transform: none;
@@ -1097,7 +1097,7 @@
             }
         }
 
-        /* Print Styles */
+        
         @media print {
             .header,
             .navbar,
@@ -1115,7 +1115,7 @@
             }
         }
 
-        /* Reduced Motion */
+        
         @media (prefers-reduced-motion: reduce) {
             *,
             *::before,
@@ -1128,7 +1128,7 @@
     </style>
 </head>
 <body>
-    <!-- Header -->
+    
     <header class="header">
         <div class="header-content">
             <div class="logo">
@@ -1458,10 +1458,10 @@
         </div>
     </section>
 
-    <!-- Scroll to Top Button -->
+   
     <button class="scroll-top" onclick="scrollToTop()" aria-label="Scroll to top">↑</button>
 
-    <!-- Footer -->
+    
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-section">
@@ -1523,7 +1523,7 @@
     </footer>
 
     <script>
-        // Carousel functionality
+        
         let currentSlide = 0;
         const slides = document.querySelectorAll('.carousel-item');
         const indicators = document.querySelectorAll('.indicator');
@@ -1572,7 +1572,7 @@
             startAutoPlay();
         }
 
-        // Touch gestures for carousel
+        
         const carousel = document.getElementById('carousel');
         
         carousel.addEventListener('touchstart', (e) => {
@@ -1595,14 +1595,14 @@
             }
         }
 
-        // Start carousel auto-play
+        
         startAutoPlay();
 
-        // Pause auto-play on hover
+        
         carousel.addEventListener('mouseenter', stopAutoPlay);
         carousel.addEventListener('mouseleave', startAutoPlay);
 
-        // Mobile menu toggle
+        
         function toggleMobileMenu() {
             const hamburger = document.querySelector('.hamburger');
             const mobileMenu = document.querySelector('.mobile-menu');
@@ -1612,18 +1612,18 @@
             mobileMenu.classList.toggle('active');
             overlay.classList.toggle('active');
             
-            // Prevent body scroll when menu is open
+            
             document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
         }
 
-        // Close mobile menu when clicking on a link
+        
         document.querySelectorAll('.mobile-menu-item').forEach(item => {
             item.addEventListener('click', () => {
                 toggleMobileMenu();
             });
         });
 
-        // Scroll to top functionality
+        
         const scrollTopBtn = document.querySelector('.scroll-top');
 
         window.addEventListener('scroll', () => {
@@ -1641,7 +1641,7 @@
             });
         }
 
-        // Lazy loading animation for sections
+       
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -50px 0px'
@@ -1663,7 +1663,7 @@
             observer.observe(section);
         });
 
-        // Keyboard navigation for carousel
+        
         document.addEventListener('keydown', (e) => {
             if (e.key === 'ArrowLeft') {
                 prevSlide();
@@ -1672,16 +1672,16 @@
             }
         });
 
-        // Performance: Debounce scroll events
+       
         let scrollTimeout;
         window.addEventListener('scroll', () => {
             clearTimeout(scrollTimeout);
             scrollTimeout = setTimeout(() => {
-                // Scroll-based animations
+               
             }, 100);
         }, { passive: true });
 
-        // Add loading animation on page load
+        
         window.addEventListener('load', () => {
             document.body.style.opacity = '1';
         });
